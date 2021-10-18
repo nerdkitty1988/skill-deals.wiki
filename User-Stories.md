@@ -4,7 +4,6 @@
 As a Project Manager, I want to see a completed Readme file so that I can understand more about your project. 
 **Acceptance Criteria**
 - [ ] Readme located at the root of your project has been updated with info from the wiki.  
-See https://github.com/adamLovettApps/JamOut/blob/main/README.md for an example. 
 
 
 
@@ -186,5 +185,14 @@ As a logged in user, I can visit my profile page so that I can edit my informati
 - [ ] Other users cannot see my personal information.
 - [ ] Other users can post ratings on my profile.
 
+
+
+***Search Complete***
+**User Story**
+As a logged in user, I can search using the search bar so that I can find offers, requests, or users that I am looking for.
+**Acceptance Criteria**
+- [ ] I can search users.
+- [ ] I can search offers. 
+- [ ] I can search requests. 
 
 
