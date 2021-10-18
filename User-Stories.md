@@ -102,3 +102,89 @@ As a User, I would like to see at least basic styling on the signup and login fo
 **NOTE**: Specific style choices are up to you. But use common sense given your time, ability and wireframes. 
 **Acceptance Criteria**
 - [ ] Sign up and Login forms have been styled appropriately. 
+
+
+
+***Splash Page Complete***
+**User Story**
+As a logged out user, I can view the splash page of the application so that I can log in or sign up.  
+**Acceptance Criteria**
+- [ ] A page appears when you navigate to the link.
+- [ ] Buttons exist in the navbar and on the page to allow log in or sign up. 
+- [ ] Page is styled appropriately.
+
+
+
+***Home Page Complete***
+**User Story**
+As a logged in user, I can view the home page of the application so that I can create new offers and requests, view nearby offers and requests, and see navigation to the rest of the application.  
+**Acceptance Criteria**
+- [ ] A page appears when you log in.
+- [ ] Buttons exist in the navbar to take me to other pages in the site. 
+- [ ] I can see offers and requests close to my location. 
+- [ ] Page is styled appropriately.
+
+
+
+***NavBar Complete***
+**User Story**
+As a logged in user, I can view the navbar of the application so that I can navigate to all pages in the site.
+**Acceptance Criteria**
+- [ ] Navbar appears at the top of the page when logged in.
+- [ ] A logo exists on the navbar that I can click to navigate to home at any time. 
+- [ ] A search bar exists on the navbar so that I can search anywhere on the site. 
+- [ ] A button exists that creates a dropdown when clicked with links to profile, logout, request, and offer pages.
+- [ ] Navbar is styled appropriately.
+
+
+
+***NavBar Complete***
+**User Story**
+As a logged in user, I can view the navbar of the application so that I can navigate to all pages in the site.
+**Acceptance Criteria**
+- [ ] Navbar appears at the top of the page when logged in.
+- [ ] A logo exists on the navbar that I can click to navigate to home at any time. 
+- [ ] A search bar exists on the navbar so that I can search anywhere on the site. 
+- [ ] A button exists that creates a dropdown when clicked with links to profile, logout, request, and offer pages.
+- [ ] A button exists that opens a form to create an offer or request when clicked.
+- [ ] Navbar is styled appropriately.
+
+
+
+***User Offers Complete***
+**User Story**
+As a logged in user, I can visit the user offers page so that I can view all of my offers.
+**Acceptance Criteria**
+- [ ] Offers are listed newest first.
+- [ ] I can edit and delete offers. 
+- [ ] I can click a button to view all offers. 
+- [ ] I can click a button to order offers by location. (BONUS)
+- [ ] Page is styled appropriately.
+
+
+
+***User Requests Complete***
+**User Story**
+As a logged in user, I can visit the user requests page so that I can view all of my requests.
+**Acceptance Criteria**
+- [ ] Requests are listed newest first.
+- [ ] I can edit and delete requests. 
+- [ ] I can click a button to view all requests. 
+- [ ] I can click a button to order requests by location. (BONUS)
+- [ ] Page is styled appropriately.
+
+
+
+***User Profile Complete***
+**User Story**
+As a logged in user, I can visit my profile page so that I can edit my information and view my ratings..
+**Acceptance Criteria**
+- [ ] I can edit my information.
+- [ ] I can view my information. 
+- [ ] I can view my ratings. 
+- [ ] I can delete my account
+- [ ] Other users cannot see my personal information.
+- [ ] Other users can post ratings on my profile.
+
+
+
