@@ -1,1 +1,6 @@
-Wire frame will go here
+![Splash](https://github.com/nerdkitty1988/skill-deals/blob/main/Skill%20Deals%20Wire%20Frame.jpg)
+![Home](https://github.com/nerdkitty1988/skill-deals/blob/main/Skill%20Deals%20Wire%20Frame%20(1).jpg)
+![UserOffer](https://github.com/nerdkitty1988/skill-deals/blob/main/Skill%20Deals%20Wire%20Frame%20(2).jpg)
+![UserRequest](https://github.com/nerdkitty1988/skill-deals/blob/main/Skill%20Deals%20Wire%20Frame%20(3).jpg)
+![UserProfile](https://github.com/nerdkitty1988/skill-deals/blob/main/Skill%20Deals%20Wire%20Frame%20(4).jpg)
+![IndividualOfferRequest](https://github.com/nerdkitty1988/skill-deals/blob/main/Skill%20Deals%20Wire%20Frame%20(5).jpg)
