@@ -1,5 +1,5 @@
 ![Splash](https://github.com/nerdkitty1988/skill-deals/blob/main/Skill%20Deals%20Wire%20Frame.jpg)
-![Home](https://github.com/nerdkitty1988/skill-deals/blob/main/Skill%20Deals%20Wire%20Frame%20(1).jpg)
+![Home](https://github.com/nerdkitty1988/skill-deals/blob/main/Skill%20Deals%20Wire%20Frame%20(6).jpg)
 ![UserOffer](https://github.com/nerdkitty1988/skill-deals/blob/main/Skill%20Deals%20Wire%20Frame%20(2).jpg)
 ![UserRequest](https://github.com/nerdkitty1988/skill-deals/blob/main/Skill%20Deals%20Wire%20Frame%20(3).jpg)
 ![UserProfile](https://github.com/nerdkitty1988/skill-deals/blob/main/Skill%20Deals%20Wire%20Frame%20(4).jpg)
