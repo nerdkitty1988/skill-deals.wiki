@@ -1,4 +1,3 @@
-# User Stories
 
 ***Replace default README File***
 **User Story**
