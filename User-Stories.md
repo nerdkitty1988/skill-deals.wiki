@@ -125,17 +125,6 @@ As a logged in user, I can view the home page of the application so that I can c
 
 
 
-***NavBar Complete***
-**User Story**
-As a logged in user, I can view the navbar of the application so that I can navigate to all pages in the site.
-**Acceptance Criteria**
-- [ ] Navbar appears at the top of the page when logged in.
-- [ ] A logo exists on the navbar that I can click to navigate to home at any time. 
-- [ ] A search bar exists on the navbar so that I can search anywhere on the site. 
-- [ ] A button exists that creates a dropdown when clicked with links to profile, logout, request, and offer pages.
-- [ ] Navbar is styled appropriately.
-
-
 
 ***NavBar Complete***
 **User Story**
@@ -156,6 +145,8 @@ As a logged in user, I can visit the user offers page so that I can view all of 
 **Acceptance Criteria**
 - [ ] Offers are listed newest first.
 - [ ] I can edit and delete offers. 
+- [ ] I can click a button to mark an offer as open or closed, to allow for repeat offers to be easily posted. 
+- [ ] I can click a button to email author of other user's offer to respond to the offer.
 - [ ] I can click a button to view all offers. 
 - [ ] I can click a button to order offers by location. (BONUS)
 - [ ] Page is styled appropriately.
@@ -167,8 +158,10 @@ As a logged in user, I can visit the user offers page so that I can view all of 
 As a logged in user, I can visit the user requests page so that I can view all of my requests.
 **Acceptance Criteria**
 - [ ] Requests are listed newest first.
+- [ ] I can click a button to mark a request as open or closed, to allow for repeat requests to be easily posted. 
 - [ ] I can edit and delete requests. 
 - [ ] I can click a button to view all requests. 
+- [ ] I can click a button to email author of other user's request to respond to the request.
 - [ ] I can click a button to order requests by location. (BONUS)
 - [ ] Page is styled appropriately.
 
@@ -194,5 +187,22 @@ As a logged in user, I can search using the search bar so that I can find offers
 - [ ] I can search users.
 - [ ] I can search offers. 
 - [ ] I can search requests. 
+
+
+***Reviews Complete***
+**User Story**
+As a logged in user, I can review users I have traded with so that I may rate my satisfaction.
+**Acceptance Criteria**
+- [ ] I can rate a user on a scale of 1-10.
+- [ ] I can write a comment about my review. 
+- [ ] I can edit this review and comment.
+
+***Location Functionality Complete***
+**User Story**
+As a logged in user, I can view requests and offers close to me.
+**Acceptance Criteria**
+- [ ] I can view requests and offers by closest.
+
+ 
 
 
